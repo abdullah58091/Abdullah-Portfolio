@@ -1,4 +1,10 @@
-import { Mail, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
+
+import {
+  FaGithub,
+  FaLinkedinIn,
+  FaGoogle,
+} from 'react-icons/fa6'
 
 export default function Contact() {
   return (
@@ -29,14 +35,13 @@ export default function Contact() {
 
         <div className="hero-buttons">
 
-          {/* Direct Gmail Compose */}
           <a
             href="https://mail.google.com/mail/?view=cm&fs=1&to=Abdullahjd6@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             className="primary-btn"
           >
-            <Mail size={16} />
+            <FaGoogle size={17} />
             SEND EMAIL
             <ArrowUpRight size={15} />
           </a>
@@ -44,19 +49,23 @@ export default function Contact() {
           <a
             href="https://github.com/abdullah58091"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="secondary-btn"
           >
-            GITHUB ↗
+            <FaGithub size={18} />
+            GITHUB
+            <ArrowUpRight size={15} />
           </a>
 
           <a
             href="https://linkedin.com/in/muhammad-abdullah-cse"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="secondary-btn"
           >
-            LINKEDIN ↗
+            <FaLinkedinIn size={18} />
+            LINKEDIN
+            <ArrowUpRight size={15} />
           </a>
 
         </div>

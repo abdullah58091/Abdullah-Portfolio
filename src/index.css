@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
 
 @import "tailwindcss";
 
@@ -542,3 +542,98 @@ button {
     padding: 25px;
   }
 }
+/* =========================================
+   TECHNOLOGY BRAND ICONS
+========================================= */
+
+.tech-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition: all 0.3s ease;
+}
+
+.tech-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  color: #a78bfa;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.tech-tag:hover .tech-icon {
+  transform: scale(1.2);
+  color: #c4b5fd;
+}
+
+.tech-tag:hover {
+  border-color: #a78bfa;
+  color: #ffffff;
+}
+
+
+/* =========================================
+   SOCIAL MEDIA BRAND ICONS
+========================================= */
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.social-links a svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.social-links a:hover svg {
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CONTACT BUTTON BRAND ICONS
+========================================= */
+
+.contact-box .hero-buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.contact-box .hero-buttons a svg {
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE TECHNOLOGY TAGS
+========================================= */
+
+@media (max-width: 650px) {
+
+  .tags {
+    gap: 8px;
+  }
+
+  .tags span {
+    font-size: 10px;
+    padding: 8px 9px;
+  }
+
+  .tech-icon {
+    width: 13px;
+    height: 13px;
+  }
+
+  .social-links {
+    gap: 15px;
+  }
+
+}
+

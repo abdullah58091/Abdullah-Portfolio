@@ -3,18 +3,22 @@ import { motion } from 'framer-motion'
 import {
   ArrowUpRight,
   ArrowDown,
-  Code2
 } from 'lucide-react'
 
+import {
+  FaGithub,
+  FaLinkedinIn,
+} from 'react-icons/fa6'
+
+import { SiLeetcode } from 'react-icons/si'
 export default function Hero() {
   return (
     <section className="hero container" id="home">
 
       <div className="hero-meta">
-        <span>MOHAMMAD ABDULLAH [SOFTWARE ENGINEERING]</span>
-
-
-
+        <span>
+          MOHAMMAD ABDULLAH [SOFTWARE ENGINEERING]
+        </span>
       </div>
 
       <div className="hero-grid">
@@ -41,52 +45,62 @@ export default function Hero() {
           </div>
 
           <p className="hero-description">
-            B.Tech Computer Science Engineering student with strong knowledge
-            of Java, Object-Oriented Programming, Data Structures,
+            B.Tech Computer Science Engineering student with strong
+            knowledge of Java, Object-Oriented Programming, Data Structures,
             DBMS and problem-solving. Passionate about software
             development and building real-world applications.
           </p>
 
           <div className="hero-buttons">
 
-            <a href="#projects" className="primary-btn">
-              VIEW PROJECTS <ArrowUpRight size={15} />
+            <a
+              href="#projects"
+              className="primary-btn"
+            >
+              VIEW PROJECTS
+              <ArrowUpRight size={15} />
             </a>
 
-           <a
-             href="/Abdullah-Resume.pdf"
-             download="Mohammad-Abdullah-Resume.pdf"
-             className="secondary-btn"
-           >
-             DOWNLOAD RESUME <ArrowDown size={15} />
-           </a>
+            <a
+              href="/Abdullah-Resume.pdf"
+              download="Mohammad-Abdullah-Resume.pdf"
+              className="secondary-btn"
+            >
+              DOWNLOAD RESUME
+              <ArrowDown size={15} />
+            </a>
 
           </div>
+
+          {/* Social Links */}
 
           <div className="social-links">
 
             <a
               href="https://github.com/abdullah58091"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
+              <FaGithub size={17} />
               GitHub ↗
             </a>
 
             <a
               href="https://linkedin.com/in/muhammad-abdullah-cse"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
+              <FaLinkedinIn size={17} />
               LinkedIn ↗
             </a>
 
             <a
               href="https://leetcode.com/u/Abdullah5554/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
-              <Code2 size={16} /> LeetCode
+              <SiLeetcode size={17} />
+              LeetCode ↗
             </a>
 
           </div>
@@ -129,13 +143,14 @@ function TerminalPanel() {
     { name: 'MySQL', level: 85 },
     { name: 'React', level: 75 },
     { name: 'Redis', level: 75 },
-    { name: 'Docker', level: 70 }
+    { name: 'Docker', level: 70 },
   ]
 
   return (
+
     <motion.div
       className="terminal"
-      id="skills"
+      id="skills-terminal"
       initial={{ opacity: 0, x: 40 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.8 }}
@@ -197,8 +212,6 @@ function TerminalPanel() {
             Backend Engineering
           </div>
 
-
-
           <div>
             Location: Prayagraj, India
           </div>
@@ -210,4 +223,3 @@ function TerminalPanel() {
     </motion.div>
   )
 }
-
