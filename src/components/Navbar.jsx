@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react'
+import { Phone } from "lucide-react";
 
 export default function Navbar() {
   return (
@@ -6,7 +6,7 @@ export default function Navbar() {
 
       <a href="#home" className="logo">
         ABDULLAH<span>.</span>
-        <small>SOFTWARE ENGINEER</small>
+        <small>JAVA SOFTWARE ENGINEER</small>
       </a>
 
       <div className="nav-links">
@@ -17,10 +17,14 @@ export default function Navbar() {
         <a href="#contact">Contact</a>
       </div>
 
-      <a href="#contact" className="contact-btn">
-        Let's Talk <ArrowUpRight size={14} />
+      <a
+        href="tel:+919528858671"
+        className="contact-btn"
+      >
+        <Phone size={15} />
+        Call Now
       </a>
 
     </nav>
-  )
+  );
 }

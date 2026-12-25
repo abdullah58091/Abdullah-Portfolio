@@ -1,16 +1,17 @@
-import { motion } from 'framer-motion'
+import { motion } from "framer-motion";
 
 import {
   ArrowUpRight,
   ArrowDown,
-} from 'lucide-react'
+} from "lucide-react";
 
 import {
   FaGithub,
   FaLinkedinIn,
-} from 'react-icons/fa6'
+} from "react-icons/fa6";
 
-import { SiLeetcode } from 'react-icons/si'
+import { SiLeetcode } from "react-icons/si";
+
 export default function Hero() {
   return (
     <section className="hero container" id="home">
@@ -131,20 +132,21 @@ export default function Hero() {
       </div>
 
     </section>
-  )
+  );
 }
+
 
 function TerminalPanel() {
 
   const skills = [
-    { name: 'Java', level: 90 },
-    { name: 'DSA', level: 89 },
-    { name: 'Spring Boot', level: 88 },
-    { name: 'MySQL', level: 85 },
-    { name: 'React', level: 75 },
-    { name: 'Redis', level: 75 },
-    { name: 'Docker', level: 70 },
-  ]
+    { name: "Java", level: 90 },
+    { name: "DSA", level: 89 },
+    { name: "Spring Boot", level: 88 },
+    { name: "MySQL", level: 85 },
+    { name: "React", level: 75 },
+    { name: "Redis", level: 75 },
+    { name: "Docker", level: 70 },
+  ];
 
   return (
 
@@ -221,5 +223,5 @@ function TerminalPanel() {
       </div>
 
     </motion.div>
-  )
+  );
 }
