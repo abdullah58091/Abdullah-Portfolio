@@ -63,7 +63,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/Abdullah-Resume.pdf"
+              href="/Mohammad_Abdullah_Resume.pdf"
               download="Mohammad-Abdullah-Resume.pdf"
               className="secondary-btn"
             >
